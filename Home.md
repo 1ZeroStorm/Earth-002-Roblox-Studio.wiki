@@ -24,9 +24,10 @@ https://github.com/user-attachments/assets/efc3432b-68f7-4cfc-b5f9-5ee533bd3914
 
 https://github.com/user-attachments/assets/41707b2d-48f6-4dd4-95de-f46e06e7c691
 
-<img width="1880" height="630" alt="codeinput room2" src="https://github.com/user-attachments/assets/8ec1caa3-4758-4458-8120-70e6438f994a" />
+<img width="945" height="630" alt="codeinput room2" src="https://github.com/user-attachments/assets/dbdb73cf-0022-4520-b6a5-8fdb363d1ca1" />
 
-<img width="1867" height="647" alt="codeinput room2 example" src="https://github.com/user-attachments/assets/089b0064-4722-4a85-9f0f-ce0a8ecd3a12" />
+<img width="971" height="647" alt="codeinput room2 example" src="https://github.com/user-attachments/assets/0f2063f2-6db8-4d99-b7c8-c9ad790bc6c1" />
+
 
 ## 3rd room overview
 - The player is tasked with linking puzzle pieces that act as light tracks, matching colors from the starting terminal to the endpoint.
